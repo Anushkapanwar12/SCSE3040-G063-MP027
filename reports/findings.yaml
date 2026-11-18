@@ -1,0 +1,66 @@
+
+group_id: "G063"
+problem_id: "MP027"
+
+data_issues:
+  leaking_column:
+    present: true
+    column: loaves_in_closing_register
+
+  unit_mixup:
+    present: false
+    column: null
+    group_value: null
+    factor: null
+
+  sentinel_value:
+    present: false
+    column: null
+    value: null
+    count: null
+
+  duplicate_rows:
+    present: true
+    count: 48
+
+  stuck_sensor:
+    present: false
+    column: null
+    start_date: null
+    end_date: null
+
+  target_typos:
+    present: true
+    count: 15
+
+  spelling_variants:
+    present: true
+    column: day_type
+    true_levels: 3
+
+tracking:
+  experiment_name: null
+  best_run_id: null
+  registered_model_name: null
+  champion_version: null
+
+monitoring:
+  psi:
+    price_rs: null
+    temp_c: null
+    footfall_index: null
+    competitor_shops: null
+    shelf_hours: null
+    orders_previous_day: null
+
+  most_drifted_feature: null
+
+  mae_by_group:
+    'Station Road': null
+    'Mall Road': null
+    'College Gate': null
+
+  worst_served_group: null
+  mae_v1_on_check: null
+  mae_v2_on_check: null
+  decision: null
