@@ -1,6 +1,7 @@
-@"
-venv/
+﻿venv/
+.venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-"@ | Set-Content .gitignore
+mlruns/
+mlartifacts/
