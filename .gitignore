@@ -5,3 +5,6 @@ __pycache__/
 .pytest_cache/
 mlruns/
 mlartifacts/
+
+.DS_Store
+data_checks_output.txt
