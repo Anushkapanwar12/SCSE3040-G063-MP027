@@ -1,10 +1,9 @@
-﻿venv/
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
+.DS_Store
 mlruns/
 mlartifacts/
-
-.DS_Store
-data_checks_output.txt
+# Keep mlflow.db, reports/, predictions/, and model artifacts tracked as required.

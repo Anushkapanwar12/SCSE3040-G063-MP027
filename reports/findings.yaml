@@ -1,66 +1,53 @@
-
-group_id: "G063"
-problem_id: "MP027"
-
+group_id: G063
+problem_id: MP027
 data_issues:
   leaking_column:
     present: true
     column: loaves_in_closing_register
-
   unit_mixup:
     present: false
     column: null
     group_value: null
     factor: null
-
   sentinel_value:
     present: false
     column: null
     value: null
     count: null
-
   duplicate_rows:
     present: true
     count: 48
-
   stuck_sensor:
     present: false
     column: null
     start_date: null
     end_date: null
-
   target_typos:
     present: true
     count: 15
-
   spelling_variants:
     present: true
     column: day_type
     true_levels: 3
-
 tracking:
   experiment_name: null
   best_run_id: null
   registered_model_name: null
   champion_version: null
-
 monitoring:
   psi:
-    price_rs: null
-    temp_c: null
-    footfall_index: null
-    competitor_shops: null
-    shelf_hours: null
-    orders_previous_day: null
-
-  most_drifted_feature: null
-
+    price_rs: 0.020140867679330588
+    temp_c: 0.04917233988922829
+    footfall_index: 0.060214319908984654
+    competitor_shops: 0.02836531969996018
+    shelf_hours: 5.2685970028432285
+    orders_previous_day: 0.05139666200718318
+  most_drifted_feature: shelf_hours
   mae_by_group:
-    'Station Road': null
-    'Mall Road': null
-    'College Gate': null
-
-  worst_served_group: null
-  mae_v1_on_check: null
-  mae_v2_on_check: null
-  decision: null
+    College Gate: 67.61875330401904
+    Mall Road: 65.40747867743563
+    Station Road: 227.0102997369951
+  worst_served_group: Station Road
+  mae_v1_on_check: 109.56894176205614
+  mae_v2_on_check: 52.591599849488176
+  decision: promote

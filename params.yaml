@@ -1,0 +1,16 @@
+paths:
+  train: data/raw/train.csv
+  later: data/raw/later.csv
+  holdout: data/raw/holdout_features.csv
+  model: models/model.joblib
+  predictions: predictions/holdout_predictions.csv
+  findings: reports/findings.yaml
+mlflow:
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: MP027_Bakery_Bread_Sales
+  registered_model_name: MP027_BakerySales
+model:
+  random_state: 42
+  validation_size: 0.20
+  psi_bins: 10
+  promotion_threshold: 0.15
