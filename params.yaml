@@ -5,12 +5,29 @@ paths:
   model: models/model.joblib
   predictions: predictions/holdout_predictions.csv
   findings: reports/findings.yaml
+
+data:
+  path: data/raw/train.csv
+  target: loaves_sold
+
 mlflow:
   tracking_uri: sqlite:///mlflow.db
   experiment_name: MP027_Bakery_Bread_Sales
   registered_model_name: MP027_BakerySales
+
 model:
   random_state: 42
+  test_size: 0.2
   validation_size: 0.20
   psi_bins: 10
   promotion_threshold: 0.15
+  candidates:
+    - name: random_forest_100
+      n_estimators: 100
+      max_depth: 10
+    - name: random_forest_200
+      n_estimators: 200
+      max_depth: 15
+    - name: random_forest_300
+      n_estimators: 300
+      max_depth: null

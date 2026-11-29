@@ -4,6 +4,9 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .DS_Store
+data_checks_output.txt
+
+# MLflow tracking files
 mlruns/
 mlartifacts/
-# Keep mlflow.db, reports/, predictions/, and model artifacts tracked as required.
+mlflow.db
