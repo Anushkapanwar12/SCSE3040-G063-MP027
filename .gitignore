@@ -9,4 +9,3 @@ data_checks_output.txt
 # MLflow tracking files
 mlruns/
 mlartifacts/
-mlflow.db
